@@ -1,0 +1,7 @@
+# Generated static-site output is rebuilt by the renderer and committed as-is.
+#
+# These files are checked out with CRLF on Windows (system-wide
+# core.autocrlf=true) while blobs are stored with LF. Declaring that layout
+# explicitly keeps the line-ending round-trip stable, so a rebuild does not
+# report every regenerated file as modified when only line endings differ.
+* text=auto eol=crlf

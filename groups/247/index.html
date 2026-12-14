@@ -3,7 +3,7 @@
 <meta charset="utf-8"/>
 <title>
             None -
-            ănlan-
+            šʲuxal-
         </title>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <meta content="" name="description"/>
@@ -49,6 +49,9 @@
 <li class="active" id="menuitem_dataset">
 <a href="../../" title="Home">Home</a>
 </li>
+<li class="" id="menuitem_methodology">
+<a href="../../methodology/" title="Methodology">Methodology</a>
+</li>
 <li class="" id="menuitem_frames">
 <a href="../../frames/" title="Frames">Frames</a>
 </li>
@@ -64,14 +67,14 @@
 </div>
 </div>
 <div class="container-fluid">
-<abbr class="unapi-id" title="http%3A%2F%2F127.0.0.1%3A6543%2Fgroups%2F247"></abbr>
+<abbr class="unapi-id" title="http%3A%2F%2F127.0.0.1%3A6544%2Fgroups%2F247"></abbr>
 <div class="row-fluid">
 <div class="span12">
 <h2>
-<a href="../../frames/3/language/6/">ănlan-</a>
+<a href="../../frames/142/language/6/">šʲuxal-</a>
 </h2>
 <p>
-<strong>Frame:</strong> <a class="Frame" href="../../frames/3/" title="LEARN">LEARN</a>
+<strong>Frame:</strong> <a class="Frame" href="../../frames/142/" title="GET LOST">GET LOST</a>
 </p>
 <p>
 <strong>Language:</strong> <a class="Language" href="../../languages/6/" title="Chuvash">Chuvash</a>
@@ -83,44 +86,75 @@
 <col style="width: 25%;"/>
 </colgroup>
 <thead>
-<tr role="row"><th aria-controls="DataTables_Table_0" aria-label="Lexeme: activate to sort column descending" aria-sort="ascending" class="sorting_asc" colspan="1" rowspan="1" style="width: 398px;" tabindex="0">Lexeme</th><th aria-controls="DataTables_Table_0" aria-label="Meaning: activate to sort column ascending" class="" colspan="1" rowspan="1" style="width: 460px;" tabindex="0">Meaning</th><th aria-controls="DataTables_Table_0" aria-label="A-class: activate to sort column ascending" class="" colspan="1" rowspan="1" style="width: 274px;" tabindex="0">A-class</th></tr>
+<tr role="row"><th aria-controls="DataTables_Table_0" aria-label="Lexeme: activate to sort column descending" aria-sort="ascending" class="sorting_asc" colspan="1" rowspan="1" tabindex="0">Lexeme</th><th aria-controls="DataTables_Table_0" aria-label="Meaning: activate to sort column ascending" class="" colspan="1" rowspan="1" tabindex="0">Meaning</th><th aria-controls="DataTables_Table_0" aria-label="A-class: activate to sort column ascending" class="" colspan="1" rowspan="1" tabindex="0">A-class</th></tr>
 </thead>
 <tbody>
 <tr class="" role="row">
-<td class="" style="vertical-align: middle;">ănlan-</td>
-<td style="vertical-align: middle;">понимать</td>
-<td style="vertical-align: middle; white-space: nowrap;">&lt;ES, S&gt;</td>
+<td class="" style="vertical-align: middle;">šʲuxal-</td>
+<td style="vertical-align: middle;">теряться</td>
+<td style="vertical-align: middle; white-space: nowrap;">&lt;ES, —&gt;</td>
 </tr></tbody>
 </table>
+<script>
+$(function () {
+  function syncTopInfo(api) {
+    var $wrapper = $(api.table().container());
+    var $bottomInfo = $wrapper.find('div.dataTables_info').last();
+    if (!$bottomInfo.length) {
+      return;
+    }
+    var $topInfo = $wrapper.find('div.dataTables_info.top-info');
+    if (!$topInfo.length) {
+      $topInfo = $('<div class="dataTables_info top-info"></div>');
+      var $filter = $wrapper.find('div.dataTables_filter').first();
+      if ($filter.length) {
+        $filter.before($topInfo);
+      } else {
+        $wrapper.prepend($topInfo);
+      }
+    }
+    $topInfo.text($bottomInfo.text());
+  }
+
+  $(document).on('init.dt draw.dt', function (e, settings) {
+    if (settings && settings.oInstance && settings.oInstance.api) {
+      syncTopInfo(settings.oInstance.api());
+    } else if (settings) {
+      syncTopInfo(new $.fn.dataTable.Api(settings));
+    }
+  });
+
+  $('table.js-table-search-sort').each(function () {
+    if ($.fn.DataTable && !$.fn.DataTable.isDataTable(this)) {
+      $(this).DataTable({
+        paging: true,
+        searching: true,
+        ordering: true,
+        autoWidth: false
+      });
+    }
+  });
+});
+</script>
 </div>
 </div>
 <div class="row-fluid">
 <div class="span12">
 <footer>
 <div class="row-fluid" style="padding-top: 15px; border-top: 1px solid black;">
-<div class="span3">
-<a href="" title=", ">
-                                , 
-                            </a>
-</div>
-<div class="span6" style="text-align: center;">
+<div class="span12" style="text-align: center;">
 <a href="http://creativecommons.org/licenses/by/4.0/" rel="license">
 <img alt="License" src="../../clld-static/images/cc-by.png" style="border-width:0"/>
 </a>
 <br/>
-<span class="Dataset" href="http://purl.org/dc/dcmitype/Dataset" property="dct:title" rel="dct:type" xmlns:dct="http://purl.org/dc/terms/"></span>
-                            edited by
-                            <span property="cc:attributionName" rel="cc:attributionURL" xmlns:cc="https://creativecommons.org/ns#">
+<span class="Dataset" href="http://purl.org/dc/dcmitype/Dataset" property="dct:title" rel="dct:type" xmlns:dct="http://purl.org/dc/terms/"></span> edited by
+            <span property="cc:attributionName" rel="cc:attributionURL" xmlns:cc="https://creativecommons.org/ns#">
 </span>
 <br/>
-                            is licensed under a
-                            <a href="http://creativecommons.org/licenses/by/4.0/" rel="license">
-                                Creative Commons Attribution 4.0 International License</a>.
-                        </div>
-<div class="span3" style="text-align: right;">
-<a class="clld-disclaimer" href="../../legal/">Disclaimer</a>
-<br/>
-</div>
+            is licensed under a
+            <a href="http://creativecommons.org/licenses/by/4.0/" rel="license">
+                Creative Commons Attribution 4.0 International License</a>.
+        </div>
 </div>
 </footer>
 </div>

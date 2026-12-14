@@ -1,4 +1,4 @@
-CLLD.base_url = "http://127.0.0.1:6543";
+CLLD.base_url = "http://127.0.0.1:6544";
 CLLD.query_params = {"static": "1"};
 CLLD.routes["__clld-static/"] = "clld-static/*subpath";
 CLLD.routes["__static/"] = "static/*subpath";
@@ -75,6 +75,8 @@ CLLD.routes["download"] = "/download";
 CLLD.routes["download_alt"] = "/download.{ext}";
 CLLD.routes["contact"] = "/contact";
 CLLD.routes["contact_alt"] = "/contact.{ext}";
+CLLD.routes["methodology"] = "/methodology/";
+CLLD.routes["methodology_no_slash"] = "/methodology";
 CLLD.routes["frame"] = "/frames/{id}";
 CLLD.routes["frame_alt"] = "/frames/{id}.{ext}";
 CLLD.routes["frames"] = "/frames";
